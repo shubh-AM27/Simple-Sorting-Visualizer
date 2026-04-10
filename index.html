@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Sorting Visualizer</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sorting Algorithm Visualizer</h1>
+
+<div class="controls">
+
+<input id="arrayInput" placeholder="Enter numbers (example: 5,3,8,1,2)">
+
+<button onclick="createArray()">Generate</button>
+
+<select id="algorithm">
+<option value="bubble">Bubble Sort</option>
+<option value="selection">Selection Sort</option>
+<option value="insertion">Insertion Sort</option>
+<option value="quick">Quick Sort</option>
+<option value="merge">Merge Sort</option>
+</select>
+
+<button class="primary" onclick="startSort()">Start Sorting</button>
+
+</div>
+
+<div id="array-container"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
