@@ -13,31 +13,45 @@ array=input.split(",").map(Number)
 const container=document.getElementById("array-container")
 container.innerHTML=""
 
+const maxValue=Math.max(...array)
+
+const containerWidth = container.clientWidth
+const barWidth = Math.max(5, (containerWidth / array.length) - 4)
+
 array.forEach(value=>{
 
 let bar=document.createElement("div")
 
 bar.classList.add("bar")
 
-bar.style.height=value*3+"px"
+let height=(value/maxValue)*300
+
+bar.style.height=height+"px"
+bar.style.width=barWidth+"px"
 
 bar.innerText=value
 
 container.appendChild(bar)
 
 })
+
 }
 
 function updateBars(){
 
 const bars=document.querySelectorAll(".bar")
 
+const maxValue=Math.max(...array)
+
 bars.forEach((bar,i)=>{
 
-bar.style.height=array[i]*3+"px"
+let height=(array[i]/maxValue)*300
+
+bar.style.height=height+"px"
 bar.innerText=array[i]
 
 })
+
 }
 
 function clearColors(){
